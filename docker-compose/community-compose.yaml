@@ -56,7 +56,7 @@ services:
       file: commons/base.yaml
       service: alfresco
   transform-core-aio:
-    image: alfresco/alfresco-transform-core-aio:5.2.0
+    image: quay.io/alfresco/alfresco-transform-core-aio:5.2.0
     mem_limit: 1536m
     environment:
       JAVA_OPTS: >-
@@ -136,7 +136,7 @@ services:
     ports:
       - "8083:8983" # Browser port
   activemq:
-    image: alfresco/alfresco-activemq:5.18-jre17-rockylinux8
+    image: quay.io/alfresco/alfresco-activemq:5.18-jre17-rockylinux8
     mem_limit: 1g
     ports:
       - "8161:8161" # Web Console
@@ -150,7 +150,7 @@ services:
       retries: 5
       start_period: 5s
   content-app:
-    image: alfresco/alfresco-content-app:7.0.0
+    image: quay.io/alfresco/alfresco-content-app:7.0.0
     mem_limit: 128m
     environment:
       APP_BASE_SHARE_URL: "http://localhost:8080/aca/#/preview/s"
